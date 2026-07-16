@@ -1,6 +1,7 @@
-Hi there 👋
+## Hi 👋 
 
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
-<br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+这里是 一个脑子里充满各种idea 的 **全栈开发者** 和 **UI 设计师** , 同时也在给知名的开源框架 做开源贡献 
+
+
+
+
